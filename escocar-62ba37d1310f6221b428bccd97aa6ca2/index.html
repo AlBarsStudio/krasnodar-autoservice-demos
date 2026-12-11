@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <meta name="theme-color" content="#f5f4ed">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Демо сайта автосервиса «EscoCar». Услуги, режим работы и адрес мастерской.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="EscoCar — демо сайта автосервиса">
+  <meta property="og:description" content="Демо сайта автосервиса «EscoCar». Услуги, режим работы и адрес мастерской.">
+  <title>EscoCar — услуги и контакты</title>
+  <script>
+    try {
+      if (localStorage.getItem("workshop-theme") === "dark") document.documentElement.dataset.theme = "dark";
+    } catch {}
+  </script>
+  <link rel="preload" as="image" href="../assets/suv.webp">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script src="data.js" defer></script>
+  <script src="../assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержанию</a>
+  <header class="header"><div class="container header-inner"><a class="brand" href="#top" aria-label="На главную"><span class="brand-symbol" aria-hidden="true"><span></span><span></span></span><span data-field="name">Название автосервиса</span></a><nav aria-label="Основная навигация"><a href="#services">Услуги</a><a href="#process">Порядок работы</a><a href="#contacts">Контакты</a></nav><div class="header-controls"><button class="theme-toggle" type="button" aria-label="Тёмная тема" aria-pressed="false" title="Тёмная тема"><span aria-hidden="true"></span></button><button class="header-action" type="button" data-open-booking>Обсудить ремонт</button></div></div></header>
+  <main id="main" tabindex="-1">
+    <noscript><p class="container script-notice">Включите JavaScript, чтобы открыть услуги и контакты мастерской.</p></noscript>
+    <section class="hero" id="top"><div class="container hero-layout"><div class="hero-copy"><h1 class="hero-name" data-field="name">Чиним честно</h1><p class="hero-subtitle" data-field="heroTitle">Ремонт и уход за автомобилем</p><p class="hero-lead">Напишите, что нужно сделать. В мастерской подскажут, как оценить работу и когда можно подъехать.</p><div class="hero-actions"><button class="button button-primary" type="button" data-open-booking>Обсудить ремонт</button><a class="under-link" href="#services">Все услуги</a></div></div><div class="hero-art"><div class="hero-light" aria-hidden="true"></div><img src="../assets/suv.webp" width="1350" height="773" alt="" fetchpriority="high"></div></div></section>
+    <section class="section services" id="services"><div class="container"><div class="section-intro"><h2>Услуги автосервиса</h2><p id="price-note" hidden>Примерные цены указаны для демонстрации и могут отличаться от действующих. Стоимость уточняйте в мастерской.</p></div><div id="services-list" class="service-list" hidden></div><div id="services-empty" class="empty-state"><span class="empty-title">Список услуг готовится</span><p>Опишите задачу сотруднику. Он подскажет, сможет ли мастерская помочь.</p><button class="under-link" type="button" data-open-booking>Задать вопрос о ремонте</button></div></div></section>
+    <section class="section process" id="process"><div class="container process-layout"><div class="process-heading"><h2>Сначала детали.<br>Потом запись.</h2><p>Чтобы не ехать зря, заранее уточните возможность ремонта и время приёма.</p><button class="button button-outline" type="button" data-open-booking>Связаться с мастерской</button></div><ol class="steps"><li><span class="step-number">01</span><div><h3>Опишите проблему</h3><p>Сообщите марку, модель и что происходит с автомобилем.</p></div></li><li><span class="step-number">02</span><div><h3>Уточните условия</h3><p>Сотрудник ответит, выполняется ли такая работа и что нужно для оценки.</p></div></li><li><span class="step-number">03</span><div><h3>Согласуйте время</h3><p>Приезжайте после подтверждения записи сотрудником.</p></div></li></ol></div></section>
+    <section class="section reviews" id="reviews" hidden>
+      <div class="container">
+        <h2 id="reviews-title">Отзывы</h2>
+        <p id="reviews-note" hidden>Вымышленные отзывы для демонстрации шаблона.</p>
+        <div class="review-grid" id="review-list"></div>
+      </div>
+    </section>
+    <section class="section faq" id="faq">
+      <div class="container faq-layout">
+        <h2>Перед визитом</h2>
+        <div class="faq-list">
+          <details><summary>Что написать мастеру?</summary><p>Укажите марку, модель и год выпуска. Кратко опишите, какая работа нужна или что изменилось в поведении автомобиля.</p></details>
+          <details><summary>Как узнать точную стоимость?</summary><p>Выберите услугу и отправьте вопрос. Если по описанию стоимость определить нельзя, уточните у мастера, нужен ли осмотр.</p></details>
+          <details><summary>Как договориться о времени?</summary><p>Предложите удобный день в сообщении. Перед поездкой дождитесь ответа мастерской с подтверждением времени.</p></details>
+        </div>
+      </div>
+    </section>
+    <section class="section contacts" id="contacts"><div class="container contacts-layout"><div><h2>Обсудим вашу задачу</h2><p>Адрес и график работы проверьте перед поездкой. Свободное время уточните у сотрудника.</p><button class="button button-primary" type="button" data-open-booking>Контакты</button></div><div class="contact-details"><div><span>Адрес</span><strong id="address">Уточняется</strong></div><div id="phone-row" hidden><span>Телефон</span><a id="phone"></a></div><div id="messenger-row" hidden><span>Мессенджер</span><a id="messenger-link" target="_blank" rel="noopener noreferrer">Написать сообщение</a></div><div><span>Режим работы</span><strong id="hours">Уточняется</strong></div><a id="map-link" class="under-link" hidden target="_blank" rel="noopener noreferrer">Построить маршрут</a></div></div><div class="container map-area" id="map-area" hidden><div class="map-label"><strong data-field="name">Автосервис</strong><span id="map-address"></span></div><iframe id="map-frame" title="Адрес мастерской на Яндекс Картах" loading="lazy" referrerpolicy="no-referrer" allowfullscreen></iframe></div></section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#top"><span class="brand-symbol" aria-hidden="true"><span></span><span></span></span><span data-field="name">Название автосервиса</span></a></div><div class="container demo-notice"><strong>Демонстрационная страница, не официальный сайт мастерской.</strong> Сведения могут измениться.<span id="demo-expiry" hidden> Показ демо до <span data-field="expiry"></span>.</span></div></footer>
+  <dialog id="booking" aria-labelledby="booking-title"><div class="dialog-inner"><button class="close" type="button" data-close-booking aria-label="Закрыть окно">×</button><h2 id="booking-title">Контакты и запись</h2><p class="dialog-lead">Спросите о цене, сроках или ближайшем времени приёма.</p><p class="dialog-service" id="booking-service" hidden></p><div id="contact-options" class="contact-options"></div><p class="privacy-note" hidden>Сообщение откроется в мессенджере. Отправку подтверждаете вы.</p></div></dialog>
+</body>
+</html>
+
